@@ -89,7 +89,7 @@ In EHM UI:
 
 ### Load Docker Images
 
-EHM ships with no built-in docker image list. Go to `System > Config > Docker Images` and click **Load Image List** — this is required before any account/package can be created.
+EHM downloads its Docker image list by itself the first time it starts, and again after each update (EHM 2.1.3 and later). Check it under `System > Config > Docker Images`. If the list is empty, click **Load Image List** there: accounts and packages can't be created without it.
 
 It fetches from `DOCKER_IMAGES_REMOTE_URL` (set in ehm-api's `.env`) on the server. If it fails, this is usually a transient network issue reaching GitHub, not a bug — on the server, run `curl <DOCKER_IMAGES_REMOTE_URL>` (see the value in ehm-api's `.env`) to confirm it's reachable, then retry from the UI.
 

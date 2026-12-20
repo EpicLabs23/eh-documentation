@@ -491,7 +491,7 @@ Sign in at `https://<your-ehm-domain>`, then:
 1. **System > Config > General Settings**: set the server's **Public IP**.
 2. **System > Config > DNS Settings**: choose the default DNS server (BIND9, Cloudflare or none).
 3. **System > Config > Email Settings**: SMTP details, so EHM can send account and alert emails.
-4. **System > Config > Docker Images**: click **Load Image List**. Accounts can't be created until this is done.
+4. **System > Config > Docker Images**: check that images are listed. EHM loads them by itself when it first starts (2.1.3 and later). If the list is empty, click **Load Image List**: accounts can't be created without it.
 5. **Package > Create Package**: create at least one package.
 6. Optional: [storage.bd backups](../ehm/storage-bd-setup), [Git integrations](../ehm/git-integrations-setup), [resource monitoring](../ehm/resource-monitoring).
 
