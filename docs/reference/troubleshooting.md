@@ -30,6 +30,22 @@ sudo quota -vs <username>
 sudo find / -user <username> -type d -exec du -h --max-depth=1 {} + 2>/dev/null | sort -rh | head -n 10
 ```
 
+## Disk limits stopped working
+
+The EHM dashboard says account disk limits are not being enforced. This usually follows a kernel upgrade that didn't bring the quota module with it. On Ubuntu 24.04 with ext4, run as root:
+
+```bash
+eh-manager fix-disk-quota
+```
+
+It installs the module for the current and future kernels and turns quotas back on. Account limits are kept. If any are missing, restart EHM to put them back straight away; otherwise it does so once a week.
+
+If the dashboard lists accounts with no working disk limit, they already use more than their limit. Raise the limit in **Edit Account** or ask the customer to free space. Saving the account applies the limit straight away.
+
+:::warning
+Don't run `quotacheck -c` on a server with accounts: it resets every limit to 0. Use `quotacheck -um /`.
+:::
+
 ## Account provisioning fails with "nginx -t failed"
 
 Symptom: creating an account fails with `Account provisioning failed: ... nginx -t failed - change reverted, nginx was never reloaded`. Older EHM versions put the real reason only in `~/.pm2/logs/ehm-api-out.log`, among many `ssl_stapling` warnings. Look for the `[emerg]` line:
