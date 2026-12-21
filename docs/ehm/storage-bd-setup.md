@@ -50,6 +50,12 @@ Contact Epic Labs 23 to get a storage.bd reseller account.
 
 Save. New accounts get a backup space automatically when they are created, and the host backup runs nightly at 02:00 server time — nothing else to do for EHM's own backup.
 
+### Let customers schedule backups
+
+By default customers back up by hand. To let an account back up on a schedule, open **Edit Account** and set **Max Backups per Day** (1 to 24). The customer then picks the times in ECP under **Backups**. Leave it empty to keep scheduling off.
+
+One scheduled backup covers all the account's files and databases. Old automatic backups are removed after each run (the customer chooses how many daily, weekly and monthly ones to keep); backups made by hand are kept.
+
 ## 4. Extra host backup paths (optional)
 
 JWT keys, all account data, the Nginx config and BIND9 zones are always included. Add anything else under **System > Host Backup > Backup Paths**.
