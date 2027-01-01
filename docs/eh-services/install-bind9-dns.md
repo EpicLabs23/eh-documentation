@@ -4,7 +4,11 @@ sidebar_position: 8
 
 # Install BIND9 DNS
 
-Optional. Install this if EH should host DNS zones for account domains. You can use Cloudflare instead, or manage DNS yourself (**System > Config > DNS Settings**).
+:::warning Only for EHM 2.0.5 and earlier
+From EHM 2.0.6, every domain's DNS zone is on Epic DNS and EHM no longer uses BIND9. Don't install this on a new server. See [Requirements](../getting-started/requirements.md).
+:::
+
+On EHM 2.0.5 and earlier, this lets EH host DNS zones for account domains.
 
 The stack runs BIND9 plus a small management API (`bind9-api`) that EHM uses to edit zones. DNS (port 53) is public; the API (port 8053) only listens on localhost.
 

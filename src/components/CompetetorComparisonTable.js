@@ -32,7 +32,7 @@ export default function CompetitorComparisonTable() {
           <FeatureRow feature="Database Support" ecp="MariaDB/MySQL, PostgreSQL, MSSQL, MongoDB" cpanel="MySQL, PostgreSQL" vesta="MySQL, PostgreSQL" cloudpanel="MariaDB, MySQL" />
           <FeatureRow feature="Email Server" ecp="Business email service (coming soon)" cpanel="Included (Exim, Dovecot)" vesta="Included (Exim, Dovecot)" cloudpanel="Not Included" />
           <FeatureRow feature="Deployment" ecp="Git (GitHub, GitLab, Bitbucket), push webhooks, upload, cPanel import" cpanel="Direct Upload" vesta="Direct Upload" cloudpanel="SFTP / SSH" />
-          <FeatureRow feature="DNS Management" ecp="Built-in (BIND9, Cloudflare)" cpanel="Built-in" vesta="Built-in" cloudpanel="Not Included" />
+          <FeatureRow feature="DNS Management" ecp="Built-in (Epic DNS)" cpanel="Built-in" vesta="Built-in" cloudpanel="Not Included" />
           <FeatureRow feature="Multi-Domain Hosting" ecp="Yes" cpanel="Yes" vesta="Yes" cloudpanel="Yes" />
           <FeatureRow feature="Multi-User Support" ecp="Yes" cpanel="Yes (Reseller & User Accounts)" vesta="Single Admin Only" cloudpanel="Yes" />
           <FeatureRow feature="Resource Usage" ecp="Lightweight" cpanel="Heavy (High RAM & CPU usage)" vesta="Lightweight" cloudpanel="Lightweight (Optimized for Cloud)" />

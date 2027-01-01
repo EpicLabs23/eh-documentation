@@ -371,7 +371,6 @@ Install any of these now if you plan to offer them. Each page ends with the `.en
 - [PostgreSQL](../eh-services/install-postgresql) and [pgAdmin](../eh-services/install-pgadmin)
 - [MSSQL](../eh-services/install-mssql)
 - [MongoDB](../eh-services/install-mongodb)
-- [BIND9 DNS](../eh-services/install-bind9-dns), if EH should host DNS zones
 
 For backups through storage.bd, install a verified `restic` binary now: [Install restic](../ehm/host-backup.md#install-restic).
 
@@ -489,7 +488,7 @@ node /epiclabs23/eh/ehm/<version>/ehm-api/prisma/create-admin.mjs
 Sign in at `https://<your-ehm-domain>`, then:
 
 1. **System > Config > General Settings**: set the server's **Public IP**.
-2. **System > Config > DNS Settings**: choose the default DNS server (BIND9, Cloudflare or none).
+2. **System > Config > Epic DNS Settings**: enter the **Epic DNS Server**, **Client ID**, **Client Secret**, **Nameserver 1** and **Nameserver 2**. Required: without them, creating an account or adding a domain fails. [Ask Epic Labs 23](https://ehm23.com/contact) if you don't have them.
 3. **System > Config > Email Settings**: SMTP details, so EHM can send account and alert emails.
 4. **System > Config > Docker Images**: check that images are listed. EHM loads them by itself when it first starts (2.1.3 and later). If the list is empty, click **Load Image List**: accounts can't be created without it.
 5. **Package > Create Package**: create at least one package.

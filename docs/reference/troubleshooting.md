@@ -84,7 +84,7 @@ The server's OS is older than the release was built for. Check the [requirements
 ## A domain doesn't resolve or goes to the wrong place
 
 - `dig <domain>` — does it point at the server's public IP?
-- If EH hosts the DNS: check the zone in ECP's **Zone Editor**, and that BIND9 is running.
+- Do the domain's nameservers, set at its registrar, match **Nameserver 1** and **Nameserver 2** in EHM's **Epic DNS Settings**? If so, check its records in ECP's **Zone Editor**. If not, change the records where its DNS is hosted.
 - `nginx -t` for config errors.
 
 ## phpMyAdmin says "You must set SignonURL!" or shows an "array offset on value of type null" warning

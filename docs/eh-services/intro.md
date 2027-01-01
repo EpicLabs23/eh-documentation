@@ -15,7 +15,7 @@ sidebar_position: 1
 | [PostgreSQL](./install-postgresql) and [pgAdmin](./install-pgadmin) | Optional — offer PostgreSQL |
 | [MSSQL](./install-mssql) | Optional — offer MSSQL |
 | [MongoDB](./install-mongodb) | Optional — offer MongoDB |
-| [BIND9 DNS](./install-bind9-dns) | Optional — host DNS zones |
+| [BIND9 DNS](./install-bind9-dns) | Not used since EHM 2.0.6 (Epic DNS replaced it) |
 
 ## Pre-requisite
 

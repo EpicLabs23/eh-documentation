@@ -28,9 +28,14 @@ Each hosting account is a separate Linux user with its own Docker container. The
 
 **Networking, DNS and SSL**
 - Nginx routing for every account domain, generated automatically.
-- DNS through BIND9, Cloudflare, or none (point records yourself).
+- A DNS zone for every domain, through Epic DNS. Staff can edit a customer's records from the account page.
 - Let's Encrypt, self-signed or uploaded certificates.
+- Rate limit packs for a package, an account or one domain.
 - Port mapping, so an account can serve an app on a port you allow.
+
+**Security**
+- Optional [two-factor sign-in](./ehm/two-factor-sign-in) for staff and customers.
+- Emails about new sign-ins, locked sign-ins and changes to an account.
 
 **Integration**
 - [Billing integration API](./integrations/billing-api) for WHMCS-style software: create, suspend, unsuspend and cancel accounts automatically.
@@ -43,16 +48,17 @@ Each hosting account is a separate Linux user with its own Docker container. The
 - [Deploy on every push](./ecp/deploy-from-git) with signed Git webhooks.
 - Separate app root and web root (for frameworks like Laravel), per-app PHP version, custom build and start commands, app logs.
 - [Managed WordPress](./ecp/managed-wordpress): one-click install with caching, hardening and automatic updates.
+- One-click n8n (workflow automation) on one of your domains, when the provider offers it.
 
 **Domains**
-- Add domains and subdomains, [redirect](./ecp/domain-redirects) one domain to another, edit DNS zones (when DNS is managed by EH), request and renew SSL certificates.
+- Add domains and subdomains, [redirect](./ecp/domain-redirects) one domain to another, edit DNS zones, request and renew SSL certificates.
 
 **Databases**
 - MariaDB/MySQL, PostgreSQL, MSSQL and MongoDB (whichever the provider enables), each account isolated to its own databases.
 - Built-in data browser, export and import, one-click phpMyAdmin and pgAdmin sign-in.
 
 **Tools**
-- File manager and code editor, web terminal, cron jobs, process (service) manager, PHP ini editor, web application firewall (WAF) settings, [backups](./ecp/backups), resource usage view, self-service update.
+- File manager and code editor, web terminal, cron jobs, process (service) manager, PHP ini editor, web application firewall (WAF) settings, [backups](./ecp/backups) by hand or on a schedule, resource usage view, self-service update.
 
 ## Requirements
 

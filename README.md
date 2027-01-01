@@ -1,6 +1,6 @@
 # eh-documentation
 
-Public documentation for EHM and ECP, published at https://docs.ecpanel.io. Built with [Docusaurus](https://docusaurus.io/).
+Public documentation for EHM and ECP, published at https://docs.ehm23.com. Built with [Docusaurus](https://docusaurus.io/).
 
 **This repository is public.** Everything here is readable by anyone, including its git history.
 

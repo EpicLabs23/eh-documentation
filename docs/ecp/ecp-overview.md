@@ -13,7 +13,7 @@ ECP is the control panel for your hosting account. Your hosting provider gives y
 | **Dashboard** | Overview of your account. |
 | **WordPress** | [Managed WordPress](./managed-wordpress) sites: install, caching, security. |
 | **Apps** | Create and manage apps: from Git, upload, FTP, an empty app, a quick-start template, or [from cPanel](./import-from-cpanel). Each app has its own domain, PHP version, commands, logs and [push-to-deploy webhook](./deploy-from-git). |
-| **Network** | Domains and subdomains (with SSL and [redirects](./domain-redirects)), port maps, port status, and the DNS zone editor (when your provider manages DNS). |
+| **Network** | Domains and subdomains (with SSL and [redirects](./domain-redirects)), port maps, port status, and the DNS zone editor. |
 | **Terminal** | A shell inside your own container. |
 | **Backups** | [Back up and restore](./backups) your files. |
 | **Code Editor** / file manager | Browse, edit, upload, download, zip and unzip files. |
@@ -32,4 +32,4 @@ When your provider publishes a new version, **System > Update** shows it. Updati
 
 ## AI assistant (MCP)
 
-Your account can also be managed by an AI assistant through the open-source [ECP MCP server](https://github.com/EpicLabs23/ecp-mcp-server). It can manage apps, domains, databases, files and more, but deliberately can't run arbitrary shell commands. Ask your provider whether they support it.
+Your account can also be managed by an AI assistant through the open-source [ECP MCP server](https://github.com/EpicLabs23/ecp-mcp-server). It can manage apps, domains, databases, files and more. You approve the connection in your own panel, and every shell command waits for your approval. Ask your provider whether they support it.

@@ -5,11 +5,11 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'Epic Labs 23',
-  tagline: 'Free shared hosting software: EHM and ECP',
-  favicon: 'img/epic-labs-icon.png',
+  title: 'EHM & ECP docs',
+  tagline: 'Install, run and use EHM and ECP',
+  favicon: 'img/ehm-icon.svg',
 
-  url: 'https://docs.ecpanel.io',
+  url: 'https://docs.ehm23.com',
   baseUrl: '/',
 
   // GitHub pages deployment config.
@@ -57,23 +57,20 @@ const config: Config = {
   plugins: [require.resolve('docusaurus-lunr-search')],
 
   themeConfig: {
-    // Replace with your project's social card
-    image: 'img/docusaurus-social-card.jpg',
+    image: 'img/social-card.png',
     navbar: {
-      // title: 'My Site',
-      logo: {
-        alt: 'Epic Labs Logo',
-        src: 'img/el23-logo.svg',
-      },
+      title: 'ehm23 docs',
+      logo: {alt: '', src: 'img/ehm-icon.svg'},
       items: [
         {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
-          label: 'EH Documentation',
+          label: 'Guides',
         },
         {to: '/blog', label: 'Blog', position: 'left'},
         {to: '/ecp-vs-compatitors', label: 'Compare', position: 'left'},
+        {href: 'https://ehm23.com', label: 'ehm23.com', position: 'right', target: '_self'},
         {
           href: 'https://github.com/EpicLabs23/ecp-ehm-free',
           label: 'GitHub',
@@ -89,6 +86,15 @@ const config: Config = {
           items: [
             {label: 'Introduction', to: '/intro'},
             {label: 'Install on a fresh server', to: '/install-in-a-fresh-server'},
+          ],
+        },
+        {
+          title: 'Product',
+          items: [
+            {label: 'EHM for providers', href: 'https://ehm23.com/ehm'},
+            {label: 'ECP for customers', href: 'https://ehm23.com/ecp'},
+            {label: "What's new", href: 'https://ehm23.com/whats-new'},
+            {label: 'Contact', href: 'https://ehm23.com/contact'},
           ],
         },
         {

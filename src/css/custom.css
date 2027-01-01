@@ -1,30 +1,49 @@
-/**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
- */
+/* Same look as ehm23.com: Manrope and Instrument Sans on cool paper, EHM blue. */
+@font-face { font-family: 'Manrope'; src: url('/fonts/manrope-latin-wght-normal.woff2') format('woff2'); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: 'Instrument Sans'; src: url('/fonts/instrument-sans-latin-wght-normal.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }
 
-/* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
-  --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --ifm-color-primary: #0068ad;
+  --ifm-color-primary-dark: #005e9c;
+  --ifm-color-primary-darker: #005893;
+  --ifm-color-primary-darkest: #004979;
+  --ifm-color-primary-light: #0072be;
+  --ifm-color-primary-lighter: #0078c7;
+  --ifm-color-primary-lightest: #0087e1;
+  --ifm-font-family-base: 'Instrument Sans', 'Noto Sans Bengali', system-ui, sans-serif;
+  --ifm-heading-font-family: 'Manrope', 'Noto Sans Bengali', system-ui, sans-serif;
+  --ifm-heading-font-weight: 700;
+  --ifm-background-color: #f5f6f8;
+  --ifm-font-color-base: #182431;
+  --ifm-heading-color: #182431;
+  --ifm-navbar-background-color: rgb(245 246 248 / 94%);
+  --ifm-navbar-height: 4.5rem;
+  --ifm-navbar-shadow: 0 1px 0 rgb(24 36 49 / 12%);
+  --ifm-footer-background-color: #0e1a27;
+  --ifm-global-radius: 0.75rem;
+  --ifm-code-font-size: 90%;
+  --ifm-table-stripe-background: transparent;
+  --docusaurus-highlighted-code-line-bg: rgb(0 104 173 / 12%);
 }
-
-/* For readability concerns, you should choose a lighter palette in dark mode. */
-[data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+html[data-theme='dark']:root {
+  --ifm-color-primary: #5db4ee;
+  --ifm-color-primary-dark: #3ea6ea;
+  --ifm-color-primary-darker: #2e9ee8;
+  --ifm-color-primary-darkest: #1784cd;
+  --ifm-color-primary-light: #7cc2f2;
+  --ifm-color-primary-lighter: #8ccaf4;
+  --ifm-color-primary-lightest: #bbdff8;
+  --ifm-background-color: #0e1a27;
+  --ifm-background-surface-color: #152536;
+  --ifm-font-color-base: #dbe5ef;
+  --ifm-heading-color: #f2f6fa;
+  --ifm-navbar-background-color: rgb(14 26 39 / 94%);
+  --ifm-navbar-shadow: 0 1px 0 rgb(255 255 255 / 10%);
+  --ifm-footer-background-color: #0a131d;
+  --docusaurus-highlighted-code-line-bg: rgb(255 255 255 / 10%);
 }
+h1, h2, h3 { letter-spacing: -0.025em; }
+.navbar__title { font: 800 1.25rem var(--ifm-heading-font-family); letter-spacing: -0.045em; }
+.navbar__brand:hover { color: inherit; }
+.theme-code-block { box-shadow: 0 0 0 1px rgb(24 36 49 / 9%); }
+.markdown table { display: block; overflow-x: auto; }

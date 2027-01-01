@@ -1,23 +1,16 @@
-/**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
- */
-
-.heroBanner {
-  padding: 4rem 0;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-}
-
-@media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
-  }
-}
-
-.buttons {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
+.home { padding-block: clamp(2.5rem, 6vw, 5rem); }
+.home h1 { text-wrap: balance; font-size: clamp(2.5rem, 5vw, 3.75rem); line-height: 1.08; letter-spacing: -0.045em; font-weight: 700; }
+.lead { max-width: 38rem; font-size: 1.125rem; line-height: 1.7; opacity: 0.8; }
+.start { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-block: 2.5rem; }
+.card { padding: clamp(1.5rem, 3vw, 2.25rem); border-radius: 1.5rem; background: linear-gradient(165deg, #dfedf9, #f1f6fb 70%); }
+.card img { height: 2.25rem; margin-bottom: 1rem; display: block; }
+.customer { background: linear-gradient(165deg, #d8f3ef, #eff9f8 70%); }
+.card ul, .more ul { list-style: none; padding: 0; margin: 0.75rem 0 0; }
+.card li a, .more li a { display: inline-flex; align-items: center; min-height: 2.5rem; font-weight: 600; }
+.customer li a { color: #0b716a; }
+.more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.more h2 { font-size: 1.125rem; margin: 0; }
+:global([data-theme='dark']) .card { background: #14304a; }
+:global([data-theme='dark']) .customer { background: #12393a; }
+:global([data-theme='dark']) .customer li a { color: #62d3c9; }
+@media (max-width: 760px) { .start, .more { grid-template-columns: 1fr; } }
