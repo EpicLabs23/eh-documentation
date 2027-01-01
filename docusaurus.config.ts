@@ -11,6 +11,9 @@ const config: Config = {
 
   url: 'https://docs.ehm23.com',
   baseUrl: '/',
+  // Pages are built as intro.html, not intro/index.html: OpenLiteSpeed (ECP)
+  // redirects /intro to /intro/ when that folder exists. See static/.htaccess.
+  trailingSlash: false,
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.

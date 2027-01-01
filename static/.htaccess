@@ -1,0 +1,13 @@
+# ECP serves index.html for unknown addresses unless the site has its own
+# .htaccess. Every page here is a real file, so unknown addresses are real 404s.
+RewriteEngine On
+
+# http:// to https://. nginx in front of ECP ends TLS and sends this header.
+RewriteCond %{HTTP:X-Forwarded-Proto} ^http$
+RewriteRule ^ https://docs.ehm23.com%{REQUEST_URI} [R=301,L]
+
+# /intro and /intro/ are the file intro.html. The form with a slash is served,
+# not redirected: /blog is both a page and a folder, and OpenLiteSpeed sends
+# /blog to /blog/ by itself, so redirecting back could loop.
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+?)/?$ /$1.html [L]
