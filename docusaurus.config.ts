@@ -62,8 +62,7 @@ const config: Config = {
   themeConfig: {
     image: 'img/social-card.png',
     navbar: {
-      title: 'ehm23 docs',
-      logo: {alt: '', src: 'img/ehm-icon.svg'},
+      logo: {alt: 'Docs for EHM and ECP', src: 'img/docs-logo.svg', width: 103, height: 28},
       items: [
         {
           type: 'docSidebar',
